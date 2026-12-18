@@ -5,23 +5,35 @@ Computer Science student at the College of Digital Innovation Technology, Rangsi
 ## Featured Projects
 
 ### CookWhat?
+
 Cross-platform meal suggestion app that ranks meals by the ingredients a user already has. I built the Flutter client.
-Stack: Flutter, Dart, Express, TiDB
+
+**Stack:** Flutter, Dart, Express, TiDB
+
 [Live app](https://cookwhat-ten.vercel.app) | [App code](https://github.com/SushiUchihah/cookwhat) | [API code](https://github.com/SushiUchihah/dinner_api)
 
 ### MoodAnime
+
 Anime discovery website that recommends titles by mood, with watch lists, comments, reactions and an admin approval workflow. I built the backend.
-Stack: Next.js, React, TiDB
+
+**Stack:** Next.js, React, TiDB
+
 [Live app](https://moodanime-mu.vercel.app) | [Code](https://github.com/SushiUchihah/moodanime)
 
 ### WASABI Online Exam Platform
+
 Exam platform with automatic grading, live teacher monitoring and browser-based proctoring. I implemented the frontend and backend code from the team's design.
-Stack: Next.js, TypeScript, Tailwind CSS, TiDB, MediaPipe
+
+**Stack:** Next.js, TypeScript, Tailwind CSS, TiDB, MediaPipe
+
 [Live app](https://wasabi-exam.vercel.app/) | [Code](https://github.com/tunlina67-wq/wasabi)
 
 ### CareScan
+
 Laundry care label reader that detects care symbols with YOLOv8 and returns washing advice. I collected the dataset photos and trained the model.
-Stack: Python, YOLOv8, Streamlit
+
+**Stack:** Python, YOLOv8, Streamlit
+
 [Live app](https://laundrycare.streamlit.app/) | [Code](https://github.com/arkarmin19/Laundry_Care)
 
 ## Skills
